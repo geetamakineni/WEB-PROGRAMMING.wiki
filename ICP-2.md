@@ -9,11 +9,16 @@ HTML Task
 The page should contain
 
 paragraphs
+
 Headings
-unordered list
 
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Code1.PNG)
 
-ordered list
+Unordered list
+
+Ordered list
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Code2.PNG)
 
 
 at least two div & span elements
@@ -26,9 +31,9 @@ images at appropriate locations in the HTML file and should be clickable i.e. wh
 
 any relevant video/YouTube video. The video should have controls like play, pause, etc.
 
-![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Code1.PNG)
 
-![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Code2.PNG)
+
+
 
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Code3.PNG)
 
