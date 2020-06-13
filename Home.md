@@ -17,7 +17,7 @@ Welcome to the WEB-PROGRAMMING wiki!
 
 5. Pull Request is created and described it.
 
-https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP1/Documentation/Pull%20Request.PNG
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP1/Documentation/Pull%20Request.PNG)
 
 6. We also forked an existing repository "angular"
 
