@@ -26,7 +26,15 @@ images at appropriate locations in the HTML file and should be clickable i.e. wh
 
 any relevant video/YouTube video. The video should have controls like play, pause, etc.
 
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Code1.PNG)
 
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Code2.PNG)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Code3.PNG)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Code4.PNG)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Code5.PNG)
 
 CSS Task
 1.Download the Source Code and run the starter code given in the'Inclass'folder with WebStorm 
