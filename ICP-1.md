@@ -11,6 +11,10 @@ In this ICP we have covered the below topics
 
 3.We created a simple Index named HTML file and ran it.
 
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP1/Documentation/WebStorm.PNG)
+
+Output is as below:
+
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP1/Documentation/Index.PNG)
 
 4. We have created an Issue and you can see the screenshot below.
