@@ -14,32 +14,34 @@ Headings
 
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Code1.PNG)
 
-Unordered list
-
-Ordered list
+Unordered list and Ordered list
 
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Code2.PNG)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Code4.PNG)
 
 
 at least two div & span elements
 
 at least four block and inline elements
 
+Images at appropriate locations in the HTML file and should be clickable i.e. when you click the image, it should redirect you to the location of the imagein a new tab
 
-images at appropriate locations in the HTML file and should be clickable i.e. when you click the image, it should redirect you to the location of the imagein a new tab
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Code3.PNG)
 
 
 any relevant video/YouTube video. The video should have controls like play, pause, etc.
 
 
-
-
-
-![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Code3.PNG)
-
-![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Code4.PNG)
-
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Code5.PNG)
+
+OUTPUTS:
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Output1.PNG)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Output2.PNG)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP2/Documentation/Q1_Output3.PNG)
 
 CSS Task
 1.Download the Source Code and run the starter code given in the'Inclass'folder with WebStorm 
