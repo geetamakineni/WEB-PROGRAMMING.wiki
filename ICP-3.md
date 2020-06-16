@@ -8,6 +8,8 @@ Objective: This assignment covers the basics of Bootstrap especially the Grid La
 
 SCRIPT FILE:
 
+We are can using a random number generator and some conditional statements in building the application.
+
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP3/Documentation/Q1_script1.PNG)
 
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP3/Documentation/Q1_script2.PNG)
