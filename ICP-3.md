@@ -16,7 +16,7 @@ SCRIPT FILE:
 
 OUTPUTS:
 
-![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP3/Documentation/Q1_Output.PNG)
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP3/Documentation/Q1_Output.png)
 
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP3/Documentation/Q1_Output_responsive.PNG)
 
