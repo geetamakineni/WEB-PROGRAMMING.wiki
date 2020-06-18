@@ -12,7 +12,7 @@ Output:
 
 ![](https://github.com/akhilkanugolu/WebProg/blob/master/ICP4/Documentation/Q1_OUT1.PNG)
 
-![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP4/Documentation/Q1_out2.PNG)
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP4/Documentation/Q1_OUT2.PNG)
 
 2.GitHub User Finder: Create an app which makes the call to the GitHubAPI (https://api.github.com/) and displays the following user's account details when any user is searched by username
 
