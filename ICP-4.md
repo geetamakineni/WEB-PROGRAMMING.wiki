@@ -30,6 +30,8 @@ XMLHttpRequest
 
 ![](https://github.com/akhilkanugolu/WebProg/blob/master/ICP4/Documentation/Code3.PNG)
 
+We have additionally given the number of repositories and the names of repositories present
+
 ![](https://github.com/akhilkanugolu/WebProg/blob/master/ICP4/Documentation/Code4.PNG)
 
 Output:
