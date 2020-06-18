@@ -36,7 +36,7 @@ Output:
 
 ![](https://github.com/akhilkanugolu/WebProg/blob/master/ICP4/Documentation/Q2_Out.PNG)
 
-![](https://github.com/akhilkanugolu/WebProg/blob/master/ICP4/Documentation/Q2_Out2.PNG)
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP4/Documentation/Q2_Out2.PNG)
 
 THANK YOU!
 
