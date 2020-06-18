@@ -1,4 +1,4 @@
-Welcome to ICP -4 Web Programming!
+Welcome to ICP 4 Web Programming!
 
 Objectives: object-oriented JavaScript along with jQuery. Accessing APIs using jQuery
 
