@@ -1,3 +1,5 @@
+Welcome to ICP -4 Web Programming!
+
 Objectives: object-oriented JavaScript along with jQuery. Accessing APIs using jQuery
 
 Hover Image Look at the Image I and Image II for reference. When user mouse hovers on the image, it should change the background of the empty frame with relevant image and text. For example, when hovered on the first image in Image I, it should change the contents (both background-image and text) of the empty frame as shown in Image II
