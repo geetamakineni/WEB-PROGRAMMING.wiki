@@ -42,7 +42,7 @@ We have additionally given the number of repositories and the names of repositor
 
 Output:
 
-![](https://github.com/akhilkanugolu/WebProg/blob/master/ICP4/Documentation/Q2_Out.PNG)
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP4/Documentation/Q2_Out.PNG)
 
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP4/Documentation/Q2_Out2.PNG)
 
