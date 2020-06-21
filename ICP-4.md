@@ -6,6 +6,10 @@ Objectives: object-oriented JavaScript along with jQuery. Accessing APIs using j
 
 Code Responsible for showing the image when hover is upDate funtion and to remove hove unDo function:
 
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP4/Documentation/Code1.1.PNG)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP4/Documentation/Code1.2.PNG)
+
 ![](https://github.com/akhilkanugolu/WebProg/blob/master/ICP4/Documentation/Code1.PNG)
 
 Output: 
@@ -15,6 +19,8 @@ Output:
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP4/Documentation/Q1_OUT2.PNG)
 
 2.GitHub User Finder: Create an app which makes the call to the GitHubAPI (https://api.github.com/) and displays the following user's account details when any user is searched by username
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP4/Documentation/Code2.1.PNG)
 
 Name of the user
 
