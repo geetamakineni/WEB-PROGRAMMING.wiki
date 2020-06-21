@@ -4,11 +4,11 @@ Objectives: object-oriented JavaScript along with jQuery. Accessing APIs using j
 
 1. Hover Image Look at the Image I and Image II for reference. When user mouse hovers on the image, it should change the background of the empty frame with relevant image and text. For example, when hovered on the first image in Image I, it should change the contents (both background-image and text) of the empty frame as shown in Image II
 
-Code Responsible for showing the image when hover is upDate funtion and to remove hove unDo function:
-
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP4/Documentation/Code1.1.PNG)
 
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP4/Documentation/Code1.2.PNG)
+
+Code Responsible for showing the image when hover is upDate funtion and to remove hove unDo function:
 
 ![](https://github.com/akhilkanugolu/WebProg/blob/master/ICP4/Documentation/Code1.PNG)
 
