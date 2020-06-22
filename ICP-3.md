@@ -26,7 +26,7 @@ OUTPUTS:
 
 GAME:
 
-![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP3/Documentation/Output1.1.png)
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP3/Documentation/Output1.1.PNG)
 
 
 2. RWD Task
