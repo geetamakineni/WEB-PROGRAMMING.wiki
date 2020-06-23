@@ -50,9 +50,9 @@ Output:
 
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP4/Documentation/Q1_OUT2.PNG)
 
-![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP4/Documentation/Q1_OUT3.PNG)
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP4/Documentation/Q1_OUT3.png)
 
-![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP4/Documentation/Q1_OUT4.PNG)
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP4/Documentation/Q1_OUT4.png)
 
 
 THANK YOU!
