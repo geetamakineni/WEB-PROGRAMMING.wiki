@@ -18,6 +18,7 @@ Approach:
 
 * Delete all todos
 
+
 2. Countdown Timer:
 
 Develop a basic countdown timer application using Angular (not AngularJS)elements which are discussed and used in Use Case. The objective of Countdown Timer is to provide a continuously decrementing display of the months, days, hours, minutes, and seconds to a user entered event.
@@ -50,9 +51,15 @@ Outputs:
 
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP5/Documentation/Out2.PNG)
 
+We are adding the To-Do tasks like icp1, icp2,....
+
+So when we add a To-Do list without giving any input, there comes a popup showing enter a task.
+
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP5/Documentation/Out3.PNG)
 
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP5/Documentation/Out4.PNG)
+
+Here, we have given a date and the timer starts counting decrementing.
 
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP5/Documentation/Out5.PNG)
 
