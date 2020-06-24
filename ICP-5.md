@@ -28,5 +28,32 @@ We have done both To-do and Countdown Timer in a single application.
 
 Code:
 
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP5/Documentation/Code1.1.PNG)
 
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP5/Documentation/Code1.2.PNG)
 
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP5/Documentation/Code1.3.PNG)
+
+Type Script:
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP5/Documentation/Script1.1.PNG)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP5/Documentation/Script1.2.PNG)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP5/Documentation/Script1.3.PNG)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP5/Documentation/Script1.4.PNG)
+
+Outputs:
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP5/Documentation/Out1.PNG)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP5/Documentation/Out2.PNG)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP5/Documentation/Out3.PNG)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP5/Documentation/Out4.PNG)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP5/Documentation/Out5.PNG)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP5/Documentation/Out6.PNG)
