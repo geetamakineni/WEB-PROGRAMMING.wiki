@@ -17,5 +17,9 @@ OBJECTIVE:
 If possible, combine both the APIs in a single application.
 
 CODE:
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP%206/Documentation/COde5.1.PNG)
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP%206/Documentation/COde5.1.PNG)
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP%206/Documentation/COde5.1.PNG)
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP%206/Documentation/COde5.1.PNG)
 
 
