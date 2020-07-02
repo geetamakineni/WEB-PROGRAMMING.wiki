@@ -28,7 +28,7 @@ edit component script:
 
 detail component script:
 
-![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP%207/DOCUMENTATION/Code3.1.PNG)
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP%207/DOCUMENTATION/Coe3.1.PNG)
 
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/ICP%207/DOCUMENTATION/Code3.2.PNG)
 
