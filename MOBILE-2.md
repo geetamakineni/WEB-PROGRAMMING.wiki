@@ -1,12 +1,5 @@
 **********WELCOME TO MOBILE PROGRAMMING ICP-9 WIKI!**********
 
-****Objective:****
-
-The goal of this ICP is to develop a pizza ordering app.
-
-****Programming Elements:****
-
-Android studio
 
 ****In-Class Programming:****
 
