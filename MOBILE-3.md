@@ -1,15 +1,15 @@
 Welcome to WEB PROGRAMMING ICP-10 WIKI
 
 
-Objective:
+**Objective:**
 
 Earthquake Info App: Displaying the recent earthquake information
 
-programming elements:
+**Programming elements:**
 
 android studio, java jdk, RESTful Services, List View,Adapter,Recycling, Multi-Threading and Async Task
 
-In-class programming:
+**In-class programming:**
 
 Create a mobile application with the following requirements.
 
@@ -19,7 +19,7 @@ Create a mobile application with the following requirements.
 
 3.Follow all the three TODO instructions in the QueryUtils.javafile and two more TODO instructions in the EarthquakeActivity.javafile and AndroidManifest.xmlto complete the functionality
 
-API endpoint:
+**API endpoint:**
 
 https://earthquake.usgs.gov/fdsnws/event/1/
 
