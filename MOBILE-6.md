@@ -50,7 +50,7 @@ Thank you, my Medical Assistant
 
 **2.Answer:**
 
-Thank you too + <user name>+ Take care 
+Thank you too + user name + Take care 
 
 **3.Question:**
 
@@ -58,7 +58,7 @@ What time is it?
 
 **3.Answer:**
 
-The time is +<current time>
+The time is +current time
 
 **4.Question:**
 
