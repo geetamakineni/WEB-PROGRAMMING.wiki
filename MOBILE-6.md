@@ -70,3 +70,18 @@ I think you have a fever. Please take this medicine.
 
 OUTPUT SCREENS:
 
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/MOBILE-6/DOCUMENTATION/Screenshot_2020-07-23-21-23-36-21_cb5a85d758a9533c2f4185720868d0d0.png)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/MOBILE-6/DOCUMENTATION/Screenshot_2020-07-23-21-23-46-48.png)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/MOBILE-6/DOCUMENTATION/Screenshot_2020-07-23-21-23-56-35_cb5a85d758a9533c2f4185720868d0d0.png)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/MOBILE-6/DOCUMENTATION/Screenshot_2020-07-23-21-24-02-66_cb5a85d758a9533c2f4185720868d0d0.png)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/MOBILE-6/DOCUMENTATION/Screenshot_2020-07-23-21-24-08-85.png)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/MOBILE-6/DOCUMENTATION/Screenshot_2020-07-23-21-24-13-15_cb5a85d758a9533c2f4185720868d0d0.png)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/MOBILE-6/DOCUMENTATION/Screenshot_2020-07-23-21-34-37-16_cb5a85d758a9533c2f4185720868d0d0.png)
+
+![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/MOBILE-6/DOCUMENTATION/Screenshot_2020-07-23-21-35-12-02_cb5a85d758a9533c2f4185720868d0d0.png)
