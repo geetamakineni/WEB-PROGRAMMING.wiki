@@ -68,7 +68,7 @@ What medicines should I take?
 
 I think you have a fever. Please take this medicine.
 
-OUTPUT SCREENS:
+****OUTPUT SCREENS:****
 
 ![](https://github.com/geetamakineni/WEB-PROGRAMMING/blob/master/MOBILE-6/DOCUMENTATION/Screenshot_2020-07-23-21-23-36-21_cb5a85d758a9533c2f4185720868d0d0.png)
 
