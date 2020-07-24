@@ -32,7 +32,9 @@ Create a Medical Assistant Application in the following steps.
 
 6.Extract the name of the user and then save it as editor level.
 
-7.Also, show the name on the screen 8.When the user asks the following questions, appropriate answers should be given: 
+7.Also, show the name on the screen 
+
+8.When the user asks the following questions, appropriate answers should be given: 
 
 Implement any three of these: 
 
