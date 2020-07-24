@@ -42,7 +42,7 @@ Implement any three of these:
 
 I am not feeling good. What should I do?
 
-**1.Answer: **
+**1.Answer:**
 
 I can understand. Please tell your symptoms in short.
 
